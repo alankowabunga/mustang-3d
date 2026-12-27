@@ -1,7 +1,7 @@
 // 289 HI-PO：缸徑 4.00、行程 2.87、點火順序 1-5-4-2-6-3-7-8。1–4 缸在乘客側、5–8 缸在駕駛側，皆由前往後數。
 const ENG = { x0: 33, y0: 15, R: 1.435, L: 5.155, deck: 8.2, cam: 5.2, px: [17.9, 13.52, 9.14, 4.76], dx: [17.05, 12.67, 8.29, 3.91], off: [0, 90, 270, 180], order: [1, 5, 4, 2, 6, 3, 7, 8] };
-// 凸輪開關角度（論壇轉述 Ford 規格：310° 開啟角、82° 重疊、114° 葉片夾角），以點火上死點為 0°
-const EV = { io: 314, ic: 624, eo: 86, ec: 396, lift: .477 };
+// Ford AMA 規格表 p.6：282° 開啟角、54° 重疊、0.020 吋間隙下揚程 .4574；以點火上死點為 0°
+const EV = { io: 330, ic: 612, eo: 102, ec: 384, lift: .457 };
 const liftAt = (p, o, c) => { const m = (o + c) / 2, h = (c - o) / 2, d = ((p - m + 1080) % 720) - 360; return Math.abs(d) < h ? Math.cos(d / h * PI / 2) ** 2 : 0; };
 
 function buildEngine() {
@@ -20,7 +20,7 @@ function buildEngine() {
     const hs = poly([[0, -3.6], [20.4, -3.6], [20.4, 2.9], [0, 2.9]]), hd = extr(hs, 3.1, M.iron, .1); hd.rotation.x = -PI / 2; hd.position.y = deck + .1; if (s > 0) hd.scale.y = -1;
     ep('head', [0, 17, 0], [hd, ...X.map(x => box(1.7, 1.7, .5, M.iron, x + (s > 0 ? -.9 : .9), 10, 3.1 * s, .2)), ...[1, 6, 11, 16, 19.5].map(x => bolt(.42, M.dark, x, 11.5, 2.4 * s, 'y'))], b);
     const vc = grp(box(20, 3.2, 5.2, M.chrome, 10.2, 13.3, -1.9 * s, 1.1), box(20.6, .4, 5.9, M.chrome, 10.2, 11.6, -1.9 * s, .15), ...[2, 18.4].map(x => bolt(.3, M.steel, x, 12, .8 * s, 'y')));
-    if (s > 0) vc.add(cyl(1.2, 1, M.chrome, 16.5, 15.2, -1.9)); else vc.add(cyl(.9, 1.2, M.black, 15.5, 15.3, 1.9));
+    if (s < 0) vc.add(cyl(1.2, 1, M.chrome, 16.5, 15.2, 1.9)); else vc.add(cyl(.6, .8, M.black, 3, 15.2, -1.9));
     ep('valvecover', [0, 30, 0], vc, b);
     const v = { int: [], exh: [], spr: [], rk: [], pr: [], lf: [] };
     X.forEach((x, i) => {
@@ -28,15 +28,15 @@ function buildEngine() {
       // 活塞、連桿
       c.piston = ep('piston', [0, 11, 0], [latheP([[0, 1.6], [1.94, 1.6], [1.97, 1.5], [1.97, 1.34], [1.88, 1.34], [1.88, 1.24], [1.97, 1.24], [1.97, 1.06], [1.88, 1.06], [1.88, .96], [1.97, .96], [1.97, .78], [1.86, .78], [1.86, .6], [1.97, .6], [1.96, -1.2], [1.8, -1.2], [1.8, .9], [0, .9]], M.alu), cylX(.456, 3, M.steel, 0, 0, 0)], at(grp(), x, 0, 0)).parent; b.add(c.piston);
       c.rings = ep('rings', [0, 14.5, 0], [1.29, 1.01, .69].map((y, k) => rot(tor(1.96, .055, k > 1 ? M.brass : M.steel, 0, y, 0), PI / 2)), c.piston);
-      c.rod = ep('rod', [0, 5.5, 0], [box(.6, 3.5, .95, M.dark, 0, 2.6, 0, .2), extrC(1.45, 1.06, .82, M.dark), extrC(.85, .47, .9, M.dark, L), bolt(.24, M.steel, 0, -1.05, 1.15, 'y'), bolt(.24, M.steel, 0, -1.05, -1.15, 'y')], at(grp(), x, 0, 0)).parent; b.add(c.rod);
-      ep('rodbearing', [0, 1, 0], [extrC(1.09, 1.02, .84, M.copper)], c.rod);
+      c.rod = ep('rod', [0, 5.5, 0], [box(.6, 3.5, .95, M.dark, 0, 2.6, 0, .2), extrC(1.45, 1.1, .82, M.dark), extrC(.85, .47, .9, M.dark, L), bolt(.24, M.steel, 0, -1.05, 1.15, 'y'), bolt(.24, M.steel, 0, -1.05, -1.15, 'y')], at(grp(), x, 0, 0)).parent; b.add(c.rod);
+      ep('rodbearing', [0, 1, 0], [extrC(1.1, 1.065, .84, M.copper)], c.rod);
       // 汽門：乘客側由前往後 進-排，駕駛側 排-進
       ['int', 'exh'].forEach(k => {
-        const dir = (k === 'int') === (s > 0) ? .95 : -.95, vx = x + dir, tilt = at(grp(), vx, deck + .12, .25 * s); tilt.rotation.x = -s * .349; b.add(tilt);
+        const dir = (k === 'int') === (s > 0) ? .95 : -.95, vx = x + dir, tilt = at(grp(), vx, deck + .44, .25 * s); tilt.rotation.x = -s * .349; b.add(tilt);
         const mv = grp(); tilt.add(mv); const rv = k === 'int' ? .89 : .72;
-        ep(k === 'int' ? 'valveI' : 'valveE', [0, 20, 0], [lathe([[0, 0], [rv, 0], [rv, .08], [.35, .42], [.17, 1], [.17, 4.9], [0, 4.9]], k === 'int' ? M.steel : M.copper, 24)], mv);
-        ep('retainer', [0, 24, 0], [cyl(.7, .22, M.steel, 0, 4.55, 0, .6), cyl(.3, .3, M.brass, 0, 4.72, 0)], mv);
-        const sp = spring(.62, .085, 5, 1, M.green); sp.userData.dyn = true; sp.position.y = 2.85; ep('vspring', [0, 21, 0], sp, tilt);
+        ep(k === 'int' ? 'valveI' : 'valveE', [0, 20, 0], [lathe([[0, 0], [rv, 0], [rv, .08], [.35, .42], [.17, 1], [.17, 4.58], [0, 4.58]], k === 'int' ? M.steel : M.copper, 24)], mv);
+        ep('retainer', [0, 24, 0], [cyl(.7, .22, M.steel, 0, 4.23, 0, .6), cyl(.3, .3, M.brass, 0, 4.4, 0)], mv);
+        const sp = spring(.62, .085, 5, 1, M.green); sp.userData.dyn = true; sp.position.y = 2.53; ep('vspring', [0, 21, 0], sp, tilt);
         const rk = at(grp(), vx, 12.95, -2.35 * s); b.add(rk);
         ep('rocker', [0, 26, 0], [box(.75, .42, 2.5, M.steel, 0, .06, -.05 * s, .18), ball(.42, M.steel, 0, .05, 0)], rk); ep('stud', [0, 25, 0], [cyl(.18, 2, M.dark, vx, 12.6, -2.35 * s), bolt(.32, M.dark, vx, 13.4, -2.35 * s, 'y')], b);
         const lift = grp(); b.add(lift); const cz = -3.68 * s;
@@ -67,7 +67,7 @@ function buildEngine() {
   const cr = grp(); E.add(cr); A.crank = cr;
   const crank = [...jx.map(x => cylX(1.124, 1.05, M.steel, x, 0, 0)), cylX(.7, 3.6, M.steel, 21.8, 0, 0), cylX(1.6, .5, M.steel, 0, 0, 0)];
   const webS = f => { const s = new T.Shape(); s.moveTo(-1.35, 0); s.lineTo(-1.25, 1.7); s.absarc(0, 1.5, 1.25, PI, 0, true); s.lineTo(1.35, 0); if (f) { s.lineTo(2.6, -.7); s.absarc(0, 0, 2.7, -.26, -PI + .26, true); } else s.absarc(0, 0, 1.4, 0, -PI, true); s.closePath(); return s; };
-  [17.47, 13.1, 8.71, 4.33].forEach((x, i) => { const g = grp(cylX(1.02, 1.9, M.steel, x, R, 0), at(extrX(webS(1), .55, M.iron), x - 1.6, 0, 0), at(extrX(webS(1), .55, M.iron), x + 1.05, 0, 0)); g.rotation.x = PI / 4 - off[i] * PI / 180; crank.push(g); });
+  [17.47, 13.1, 8.71, 4.33].forEach((x, i) => { const g = grp(cylX(1.06, 1.9, M.steel, x, R, 0), at(extrX(webS(1), .55, M.iron), x - 1.6, 0, 0), at(extrX(webS(1), .55, M.iron), x + 1.05, 0, 0)); g.rotation.x = PI / 4 - off[i] * PI / 180; crank.push(g); });
   ep('crank', [0, -13, 0], crank, cr);
   ep('balancer', [15, -4, 0], [cylX(3.2, 1.3, M.black, 23.6, 0, 0), cylX(3.35, .7, M.iron, 23.6, 0, 0), box(.72, .1, .5, M.white, 23.6, 3.36, 0, .02)], cr);
   ep('crankpulley', [19, -4, 0], [at(latheX([[.6, -.4], [3, -.4], [2.6, 0], [3, .4], [.6, .4]], M.black), 24.9, 0, 0), cylX(.5, .4, M.steel, 25.4, 0, 0, .5, 6)], cr);
@@ -84,22 +84,22 @@ function buildEngine() {
   ep('camshaft', [0, 11, 0], cams, cm);
   ep('camgear', [12, 5, 0], gearX(42, 3, .5, .6, M.alu), at(grp(), 21, 0, 0)); cm.add(PARTS.camgear[0].parent);
   ep('fuelcam', [15, 5, 0], [at(extrX(circ(1.1, [0, .25, .3]), .5, M.steel), 21.5, .25, 0)], cm);
-  const chain = new T.InstancedMesh(new T.BoxGeometry(.42, .16, .34), M.dark, 56); chain.userData.dyn = true; A.chain = chain; ep('timingchain', [16, 0, 0], at(chain, 21, 0, 0));
+  const chain = new T.InstancedMesh(new T.BoxGeometry(.42, .16, .34), M.dark, 58); chain.userData.dyn = true; A.chain = chain; ep('timingchain', [16, 0, 0], at(chain, 21, 0, 0));
   ep('timingcover', [22, 0, 0], [at(extrX(poly([[-3.4, -2.3], [3.4, -2.3], [3.9, 5], [2.6, 8.4], [-2.6, 8.4], [-3.9, 5]]), .3, M.alu), 22.3, 0, 0), at(extrX(circ(1.7, [0, 0, .9]), .5, M.alu), 22.5, 0, 0)]);
 
   // 機油系統
   ep('oilpump', [0, -16, 0], [box(2.4, 2.2, 2.6, M.iron, 17.6, -3, 2, .4), rod([17.6, -1.8, 2], [18.9, 4.2, .6], .22, M.steel)]);
   ep('oilpickup', [-3, -18, 0], [tube([[16.6, -3.8, 2], [14, -4.6, 1.8], [12.6, -5.8, .6], [12.5, -6.6, 0]], .33, M.steel), cyl(1.5, .5, M.steel, 12.5, -6.9, 0, 1)]);
   ep('oilfilter', [6, -6, -12], [rot(cyl(1.85, 4.6, M.white, 17.4, -.4, -7.6), PI / 2 - .3), rot(cyl(1.88, .5, M.red, 17.4, -.6, -6.8), PI / 2 - .3)]);
-  ep('dipstick', [4, 10, -8], [tube([[15, -1, -5.4], [15.4, 5, -7.4], [15.2, 11, -8.4]], .16, M.steel), tor(.5, .1, M.steel, 15.2, 11.6, -8.4)]);
+  ep('dipstick', [8, 10, 6], [tube([[22.4, .6, 3.6], [22.9, 3.4, 5.8], [22.7, 9, 6.8], [22.5, 14, 7.4]], .16, M.steel), tor(.5, .1, M.steel, 22.5, 14.5, 7.4)]);
 
   // 進氣歧管、化油器、空濾
   const carb = at(grp(), 11, 13.6, 0); E.add(carb);
   ep('intake', [0, 24, 0], [box(9.5, 1.5, 7, M.block, 11, 12, 0, .5), box(20, .5, 7, M.block, 10.4, 9, 0, .2), ...A.cyl.map(c => tube([[11 + (c.v.int.vx - 11) * .3, 11.6, 1.6 * c.s], [lerp(11, c.v.int.vx, .75), 11.2, 3.2 * c.s], [c.v.int.vx, 9.6, 5 * c.s]], .85, M.block)), at(latheX([[1.3, 0], [1.3, 2.2], [1.6, 2.4], [1.6, 2.8]], M.block), 18, 10.3, 1.2)]);
-  const bores = [[1.7, -1.35], [1.7, 1.35], [-1.5, -1.45], [-1.5, 1.45]], cb = poly([[-3.4, -3], [3.4, -3], [3.4, 3], [-3.4, 3]]); bores.forEach(([x, z], i) => hole(cb, x, z, i < 2 ? .78 : .84));
+  const bores = [[1.7, -1.35], [1.7, 1.35], [-1.5, -1.45], [-1.5, 1.45]], cb = poly([[-3.4, -3], [3.4, -3], [3.4, 3], [-3.4, 3]]); bores.forEach(([x, z], i) => hole(cb, x, z, .8));
   const lay = (y, h, m) => { const o = extr(cb, h, m, .08); o.rotation.x = PI / 2; o.position.y = y + h; return o; };
   ep('carb', [0, 32, 0], [lay(-.8, 1.2, M.gold), lay(.7, 1.9, M.gold), box(2.4, 2.3, 5.6, M.gold, 4.3, 1.9, 0, .5), box(2.4, 2.3, 5.6, M.gold, -4.3, 1.9, 0, .5), lay(2.9, .9, M.gold), ...bores.map(([x, z]) => cyl(.24, .5, M.brass, x, 3, z)), rod([5.2, 1.4, -1.6], [6, 1.4, -1.6], .3, M.brass)], carb);
-  A.throttle = bores.map(([x, z], i) => { const g = at(grp(), x, -.3, z); carb.add(g); ep('throttleplate', [0, 28, 0], [cyl(i < 2 ? .75 : .81, .06, M.brass, 0, 0, 0), cylZ(.1, 2.4, M.steel, 0, 0, 0)], g); return g; });
+  A.throttle = bores.map(([x, z], i) => { const g = at(grp(), x, -.3, z); carb.add(g); ep('throttleplate', [0, 28, 0], [cyl(.77, .06, M.brass, 0, 0, 0), cylZ(.1, 2.4, M.steel, 0, 0, 0)], g); return g; });
   ep('throttlelink', [-3, 30, -8], [rod([1.7, -.3, -3], [1.2, -1.4, -3.4], .16, M.steel), rod([1.2, -1.4, -3.4], [-13, 3, -9], .14, M.steel), ball(.24, M.steel, 1.2, -1.4, -3.4)], carb);
   ep('airfilter', [0, 46, 0], [at(lathe([[5.3, 0], ...Array.from({ length: 1 }, () => [6.2, 0]), [6.2, 2.4], [5.3, 2.4], [5.3, 0]], M.white, 90), 0, 4.8, 0), ...ring(60, a => rot(box(.12, 2.3, .16, M.orange, 6.2 * Math.cos(a), 6, 6.2 * Math.sin(a), .03), 0, -a))], carb);
   ep('aircleaner', [0, 52, 0], [at(lathe([[0, .55], [1.2, .5], [6.4, .3], [7, 0], [7, -.25]], M.chrome, 72), 0, 7.4, 0), at(lathe([[2.4, 0], [6.6, 0], [7, .4]], M.chrome, 72), 0, 4.5, 0), cyl(.45, .5, M.chrome, 0, 8.1, 0)], carb);
@@ -130,7 +130,7 @@ function buildEngine() {
   const wp = at(grp(), 0, 5.8, 0); E.add(wp); A.wp = wp;
   ep('impeller', [25, 0, 0], [cylX(.35, 5, M.steel, 24.6, 0, 0), ...ring(6, a => rot(grp(box(.6, 1.3, .16, M.steel, 23.4, 1.1, 0, .04)), a))], wp);
   ep('fanpulley', [33, 0, 0], at(latheX([[.4, -.4], [3, -.4], [2.6, 0], [3, .4], [.4, .4]], M.black), 26.9, 0, 0), wp);
-  ep('fan', [40, 0, 0], [cylX(1.7, 1.6, M.alu, 28.4, 0, 0), ...ring(5, a => { const bl = box(.12, 6, 3.6, M.steel, 0, 4.9, 0, .05); bl.rotation.y = .6; bl.position.x = 29.2; return rot(grp(bl), a); })], wp);
+  ep('fan', [40, 0, 0], [cylX(1.7, 1.6, M.alu, 28.4, 0, 0), ...[0, 75, 180, 255].map(a => { const bl = box(.12, 6, 3.6, M.steel, 0, 4.9, 0, .05); bl.rotation.y = .6; bl.position.x = 29.2; return rot(grp(bl), a * PI / 180); })], wp);
   const al = at(grp(), 25.3, 5.6, 9.2), alr = grp(); E.add(al); al.add(alr); A.alt = alr;
   ep('alternator', [16, 6, 12], [at(latheX([[.5, -4.4], [2.3, -4.2], [2.6, -3.4], [2.6, -.9], [2, -.2], [.5, -.1]], M.alu), 0, 0, 0), box(1.4, 3, .8, M.iron, -2, -3.4, -.6, .2), rod([-1, 2.4, -1], [-1.6, 2.2, -5.6], .28, M.steel)], al);
   ep('altpulley', [22, 6, 12], [at(latheX([[.3, -.35], [1.7, -.35], [1.4, 0], [1.7, .35], [.3, .35]], M.black), .9, 0, 0), ...ring(8, a => rot(grp(box(.5, 1.5, .1, M.steel, .2, 1.5, 0, .02)), a))], alr);
@@ -146,7 +146,7 @@ function buildEngine() {
   ep('starter', [-4, -6, 14], [cylX(2.1, 7, M.black, 4.6, -1.6, 7.6), cylX(1.6, 2.4, M.alu, .2, -1.6, 7.6)]);
   const sg = at(grp(), -1.4, -1.6, 7.6); E.add(sg); A.starter = sg; ep('bendix', [-8, -6, 14], gearX(9, .95, .8, .3, M.steel), sg);
   mirror(s => ep('enginemount', [0, -8, 10 * s], [box(4, 3.6, 1.2, M.dark, 13, -.5, 6 * s, .2), box(4, 1.8, 2.6, M.rubber, 13, -1.6, 8 * s, .4), box(5, .5, 3.6, M.dark, 13, -2.8, 9.4 * s, .1)]));
-  ep('pcv', [-2, 26, -6], [tube([[2, 13, -9], [3, 16, -7], [7, 14, -2]], .3, M.rubber), cyl(.5, 1.4, M.steel, 2, 12.6, -9)]);
+  ep('pcv', [-2, 26, 6], [tube([[3, 12.6, 9.9], [3, 15.6, 9.6], [5, 16.4, 5], [7.4, 13.4, 1.4]], .3, M.rubber), rot(cyl(.5, 1.2, M.steel, 3, 12.5, 9.8), PI / 4)]);
 }
 
 function animEngine(th) {   // th：曲軸角（度，0–720）
@@ -161,7 +161,7 @@ function animEngine(th) {   // th：曲軸角（度，0–720）
     for (const k of ['int', 'exh']) { const l = k === 'int' ? liftAt(p, EV.io, EV.ic) : liftAt(p, EV.eo, EV.ec), v = c.v[k]; v.mv.position.y = -l * EV.lift; v.lift.position.y = l * .298; v.rk.rotation.x = c.s * l * .29; v.sp.scale.y = 1.62 - l * EV.lift; }
   }
   // 正時鏈
-  const r1 = 1.55, r2 = 3, C = cam, be = Math.asin((r2 - r1) / C), sl = Math.sqrt(C * C - (r2 - r1) ** 2), a1 = PI - 2 * be, a2 = PI + 2 * be, len = r1 * a1 + r2 * a2 + 2 * sl, m = new T.Matrix4(), n = 56;
+  const r1 = 1.55, r2 = 3, C = cam, be = Math.asin((r2 - r1) / C), sl = Math.sqrt(C * C - (r2 - r1) ** 2), a1 = PI - 2 * be, a2 = PI + 2 * be, len = r1 * a1 + r2 * a2 + 2 * sl, m = new T.Matrix4(), n = 58;
   for (let i = 0; i < n; i++) {
     let q = ((i / n * len + t * r1) % len + len) % len, z, y, a;   // 由前方看順時針＝往 −z 前進
     if (q < r2 * a2) { const w = -be + q / r2; z = r2 * Math.cos(w); y = C + r2 * Math.sin(w); a = w; }

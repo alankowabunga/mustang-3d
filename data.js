@@ -19,7 +19,7 @@ taillamp|elec|三條式尾燈|Tail lamp|每側三道直條，是第一代 Mustan
 seatF|cabin|前桶椅|Bucket seat|獨立前座，坐墊下是鋼骨架、彈簧與泡棉。|原稿稱黑色內裝近乎全新。Survivor 路線下，先清潔保存。
 seatbelt|cabin|安全帶|Lap belt|兩點式腰帶，鎖在底板上。|織帶會隨年份失去強度，上路前檢查標籤與織帶狀況。
 sill|unibody|門檻結構|Rocker panel|封閉的箱型斷面，是單體式車身最重要的縱向受力件之一。|從內部鏽起，外觀看不出來。用內視鏡或敲擊檢查。
-tower|unibody|避震塔|Shock tower|承受前輪上方彈簧與避震器的力，再傳到車體。|檢查焊點與上控制臂孔周圍有沒有裂紋。原稿寫「shock tower 下移 1 吋」，實際鑽孔位置沒說清楚，鑽下去不能復原。
+tower|unibody|避震塔|Shock tower|承受前輪上方彈簧與避震器的力，再傳到車體。|檢查焊點與上控制臂孔周圍有沒有裂紋。原稿寫「shock tower 下移 1 吋」，沒說鑽哪裡。這台車常見的做法是把塔上的上控制臂安裝孔下移約 1 吋，要向車主確認。鑽下去不能復原。
 apron|unibody|引擎室內葉子板|Inner fender apron|連接防火牆與車頭，隔開輪拱泥水與引擎室。|電瓶下方最容易被酸液腐蝕。
 railF|unibody|前縱樑|Front frame rail|沿引擎兩側往後接到底板下，引擎、懸吊與轉向機都鎖在上面。|有變形或補焊痕跡，要先量車架再談其他工程。
 railR|unibody|後縱樑|Rear frame rail|後避震與板片彈簧的力由它承受，越過後軸上方。|彈簧前後吊點附近是檢查重點。
@@ -48,9 +48,9 @@ floor|unibody|乘客艙底板|Floor pan|單體式車身的主要底面，中央�
 firewall|unibody|防火牆|Firewall|隔開引擎室與車室，煞車總泵、離合器拉桿與轉向柱穿過這裡。|踏板支架周圍如有裂紋要先補強。
 trunkfloor|unibody|後座與後廂底板|Rear floor and trunk|連接後縱樑，油箱從後廂上方放入，上緣就是後廂底的一部分。|備胎位置與油箱法蘭周圍容易積水。
 xmember|unibody|橫樑|Crossmember|左右縱樑之間的連接件，也支撐引擎前方與變速箱。|核對螺栓與焊點。
-brace|unibody|避震塔拉桿|Export brace|把避震塔拉回防火牆，減少車頭扭曲。模型以三支桿件表示。|原車是分離式支撐或一體式拉桿，要看實車。
+brace|unibody|避震塔拉桿|Export brace|把避震塔拉回防火牆，減少車頭扭曲。|資料記載美國國內車用左右兩支分離式拉桿，一體式多見於外銷車與 Shelby。看實車裝的是哪種。
 dash|cabin|儀表台|Dash panel|鋼製面板加軟墊，後方藏著暖氣箱、線束與儀表。|軟墊龜裂很常見，Survivor 路線先保存原件。
-gauges|cabin|儀表組|Instrument cluster|橫式時速表，兩側是油量與水溫。機油壓力與充電用警示燈。|K-code 另有不同儀表組合，現車樣式以照片核對。
+gauges|cabin|儀表組|Instrument cluster|橫式時速表，兩側是油量與水溫。機油壓力與充電用警示燈。|標準是這種橫式儀表。GT 套件或豪華內裝則是五圓錶，另有加購的 Rally-Pac 轉速表與時鐘。以現車照片核對。
 glovebox|cabin|手套箱|Glove box|乘客側置物箱。|原始文件、保固牌可能還在裡面。
 radio|cabin|收音機|Radio|選配 AM 收音機。|通電前先確認喇叭有接，空載可能燒毀輸出級。
 carpet|cabin|地毯|Carpet|成型地毯，蓋住底板與傳動通道。|掀開檢查底板，是鏽蝕初檢最快的一步。
@@ -63,18 +63,18 @@ block|engine|汽缸體|Engine block|鑄鐵 V8，左右兩列各四缸、夾角 9
 headgasket|engine|汽缸床墊|Head gasket|夾在缸體與汽缸蓋之間，同時密封燃燒壓力、冷卻水與機油。|久放後第一次發動，注意排白煙、水箱冒泡或機油變乳白。
 head|engine|汽缸蓋|Cylinder head|構成燃燒室上半部，裡面有進排氣道、水道與汽門。|開蓋與否看缸壓與漏氣測試結果，不要預設要拆。
 valvecover|engine|汽門室蓋|Valve cover|蓋住搖臂，防止機油外濺，加油口也在上面。|拆這兩片就能看到搖臂與彈簧，是低成本的檢查窗口。
-piston|engine|活塞|Piston|承受燃燒壓力並推動連桿。289 HI-PO 用平頂活塞，壓縮比 10.5:1。|高壓縮比是需要高辛烷值燃油的原因。原稿第一階段打算用 104 辛烷值。
+piston|engine|活塞|Piston|承受燃燒壓力並推動連桿。289 HI-PO 用平頂活塞，Ford 公布的壓縮比是 10.5:1。|高壓縮比需要高辛烷值燃油，Ford 規格表寫的是 premium。原稿第一階段打算用 104 辛烷值。
 rings|engine|活塞環|Piston rings|上兩道封住燃燒氣體，第三道刮除缸壁多餘機油。|久放可能黏死。先滴入滲透油浸泡，再用手轉動引擎。
 rod|engine|連桿|Connecting rod|把活塞的直線運動變成曲軸的旋轉。HI-PO 用較粗的連桿螺栓。|大修時量測大端真圓度與螺栓狀態。
 rodbearing|engine|連桿軸瓦|Rod bearing|薄薄一層軟金屬，靠油膜把連桿與曲軸隔開，正常運轉時不直接接觸。|沒有油壓就發動，最先傷的是這裡。
-crank|engine|曲軸|Crankshaft|四個曲柄銷互成 90°，每根銷接左右各一支連桿。平衡塊抵消往復質量。|發動前用長扳手轉動前端螺栓，確認能順轉兩圈。
+crank|engine|曲軸|Crankshaft|四個曲柄銷互成 90°，每根銷接左右各一支連桿。平衡塊抵消往復質量。|前端另有一塊 HI-PO 專用配重，拆修時不能漏裝。發動前用長扳手轉動前端螺栓，確認能順轉兩圈。
 mainbearing|engine|主軸承|Main bearing|五道軸承托住曲軸，機油從主油道先送到這裡。|油壓低常與這裡的間隙有關。
 maincap|engine|主軸承蓋|Main bearing cap|從下方把曲軸鎖在缸體上，一般認為 HI-PO 用較強壯的版本。|拆過要照原位與方向裝回。
 balancer|engine|曲軸減震器|Harmonic balancer|外圈隔著橡膠，吸收曲軸扭轉振動，外圈刻有點火正時記號。HI-PO 的比較厚。|橡膠老化會讓外圈滑動，正時記號就不準。
 crankpulley|cool|曲軸皮帶盤|Crank pulley|用 V 型皮帶帶動水泵、風扇與發電機。|檢查皮帶盤是否偏擺。
 crankgear|valve|曲軸鏈輪|Crank sprocket|齒數是凸輪鏈輪的一半，讓凸輪軸以一半轉速旋轉。|鏈條鬆弛時，正時會飄。
-camshaft|valve|凸輪軸|Camshaft|16 個凸輪各管一支汽門。每轉一圈，引擎剛好完成一次四行程。|HI-PO 用機械式挺桿凸輪。首次運轉要確保機油品質與油壓。
-camgear|valve|凸輪鏈輪|Cam sprocket|直徑是曲軸鏈輪的兩倍，轉速減半。|早期尼龍齒面容易老化碎裂，碎屑會掉進油底殼。
+camshaft|valve|凸輪軸|Camshaft|16 個凸輪各管一支汽門。每轉一圈，引擎剛好完成一次四行程。|Ford 規格表記載進、排氣各開啟 282°，重疊 54°，汽門揚程 0.457 吋。首次運轉要確保機油品質與油壓。
+camgear|valve|凸輪鏈輪|Cam sprocket|直徑是曲軸鏈輪的兩倍，轉速減半。|Ford 規格表記載為鑄鐵。若以前換過尼龍齒面的零件，老化後會碎裂掉進油底殼，拆開時確認。
 fuelcam|fuel|汽油泵偏心輪|Fuel pump eccentric|裝在凸輪軸前端，每轉一圈推動一次汽油泵搖臂。|換泵時確認搖臂壓在偏心輪上。
 timingchain|valve|正時鏈條|Timing chain|讓活塞位置與汽門開關保持固定關係。|左右轉曲軸，看分電盤轉子延遲幾度才跟上，就能估計鏈條鬆弛。
 timingcover|valve|正時蓋|Timing cover|封住鏈條，也是水泵與汽油泵的安裝座。|前油封漏油很常見。
@@ -82,38 +82,38 @@ valveI|valve|進汽門|Intake valve|開啟時讓油氣進入汽缸，尺寸比�
 valveE|valve|排汽門|Exhaust valve|放出燃燒後的高溫廢氣，工作溫度遠高於進汽門。|舊引擎改用無鉛汽油時，汽門座磨耗是常被討論的題目，請引擎師傅評估。
 retainer|valve|汽門彈簧座與鎖片|Retainer and keepers|兩片錐形鎖片把彈簧座卡在汽門桿上。|拆裝要用彈簧壓縮器，小心彈飛。
 vspring|valve|汽門彈簧|Valve spring|把汽門拉回座面。HI-PO 轉速高，彈簧也較硬。|久放受壓的彈簧可能失去彈力，需量測。
-rocker|valve|搖臂|Rocker arm|像蹺蹺板。推桿頂起一端，另一端把汽門壓開，並把行程放大約 1.6 倍。|HI-PO 要定期調整汽門間隙，會有規律的滴答聲。
-stud|valve|搖臂螺柱|Rocker stud|搖臂的支點，螺帽高低決定汽門間隙。|檢查螺柱是否被拉高。
+rocker|valve|搖臂|Rocker arm|像蹺蹺板。推桿頂起一端，另一端把汽門壓開，並把行程放大約 1.6 倍。|原廠汽門間隙為熱車 0.020 吋，要定期調整。規律的滴答聲是正常的。
+stud|valve|搖臂螺柱|Rocker stud|搖臂的支點，螺帽高低決定汽門間隙。|HI-PO 用鎖入式螺柱，不像一般 289 的壓入式會被拉高。檢查螺紋、螺帽是否鬆動及支點磨耗。
 lifter|valve|機械式挺桿|Solid lifter|騎在凸輪上，把旋轉變成上下運動。實心挺桿在高轉速不會像液壓挺桿那樣失準。|這是 K-code 與一般 289 的關鍵差異，買零件時不要買成液壓式。
 pushrod|valve|推桿|Pushrod|把挺桿的動作往上傳給搖臂。|在玻璃上滾一下，就能看出有沒有彎。
-oilpan|oil|油底殼|Oil pan|儲存機油，前方較深的部位是集油槽。|放油時檢查金屬屑、水分與沉積物。
-oilpump|oil|機油泵|Oil pump|由分電盤軸下方的六角桿帶動，把機油加壓送往全引擎。|可拆下分電盤，用電鑽帶動油泵先建立油壓，再第一次發動。
+oilpan|oil|油底殼|Oil pan|儲存機油，前方較深的部位是集油槽。|含濾芯共 5 夸脫。放油時檢查金屬屑、水分與沉積物。
+oilpump|oil|機油泵|Oil pump|由分電盤軸下方的六角桿帶動，把機油加壓送往全引擎。|可拆下分電盤，用電鑽帶動油泵先建立油壓，再第一次發動。原廠正常油壓為 2,000 rpm 時 50–60 psi。
 oilpickup|oil|吸油濾網|Oil pickup|從集油槽底部吸油，擋住大顆雜質。|積碳堵塞會造成油壓不足。
 oilfilter|oil|機油濾芯|Oil filter|機油離開油泵後先過濾再進主油道。|原稿第一階段要換機油與濾芯。Motorcraft FL-1A 已列在價格表。
-dipstick|oil|機油尺|Dipstick|量集油槽油位。|發動前先看油色與油位。
+dipstick|oil|機油尺|Dipstick|量集油槽油位。|管子從引擎前方的正時蓋伸出，在乘客側。發動前先看油色與油位。
 intake|fuel|進氣歧管|Intake manifold|把化油器的油氣分配到八個進氣口，前端也有冷卻水通道。|檢查真空漏氣。怠速不穩時常是墊片問題。
-carb|fuel|四桶化油器|Autolite 4100 4V|空氣流過喉管時壓力下降，把汽油吸出並霧化。小油門只用前兩桶，踩深後桶才加入。|原稿要拆下整修。資料對這顆化油器流量說法不一，480 與約 600 cfm 都有，買料以本體鑄號與標牌為準。
+carb|fuel|四桶化油器|Autolite 4100 4V|空氣流過喉管時壓力下降，把汽油吸出並霧化。小油門只用前兩桶，踩深後桶才加入。|原稿要拆下整修。Ford 規格表記載 HI-PO 四個桶徑相同，都是 1.562 吋。一般稱 600 cfm，480 cfm 是較小的另一款。買料以本體標牌為準。
 throttleplate|fuel|節氣門片|Throttle plate|油門踏板實際控制的東西。開得越大，進氣越多。|軸孔磨耗會漏真空。
 throttlelink|fuel|油門連桿|Throttle linkage|把踏板動作傳到化油器。|確認放開後能完全回位，這是安全項目。
 airfilter|fuel|空氣濾芯|Air filter|擋住灰塵。HI-PO 是開放式濾芯，四周都能進氣。|換新。
 aircleaner|fuel|空氣濾清器蓋|Air cleaner lid|鍍鉻圓蓋，HI-PO 引擎室的外觀特徵。|原件值得保存。
-choke|fuel|阻風門|Choke|冷車時限制空氣，讓油氣變濃方便發動。|HI-PO 資料多記為手動式，現車以實物為準。
+choke|fuel|阻風門|Choke|冷車時限制空氣，讓油氣變濃方便發動。|Ford 規格表記載 HI-PO 用手動阻風門，其他 289 用自動式。
 fuelpump|fuel|機械式汽油泵|Mechanical fuel pump|凸輪軸偏心輪推動搖臂與膜片，把汽油從車尾吸到車頭。|膜片破裂時汽油可能漏進油底殼。原稿要整修或更換。
-fuelline|fuel|油泵到化油器油管|Pump-to-carb line|鋼管搭配濾芯。|橡膠段全部換新，並用耐乙醇材質。
+fuelline|fuel|油泵到化油器油管|Pump-to-carb line|鋼管，把汽油從油泵送到化油器。|橡膠段全部換新，並用耐乙醇材質。原廠濾芯在油泵上和油箱內，管路中間若有濾芯，應是後來加裝的。
 exhmanifold|exh|排氣歧管|Exhaust manifold|HI-PO 專用鑄鐵件，流道比一般 289 順暢，外形接近頭段。|原件有價值。拆螺栓前先泡滲透油，斷在缸蓋裡很難處理。
-distributor|elec|分電盤本體|Distributor|由凸輪軸驅動，轉速是曲軸一半。決定哪一缸在什麼時候點火。|HI-PO 資料記為雙白金、無真空提前，只靠離心提前。
+distributor|elec|分電盤本體|Distributor|由凸輪軸驅動，轉速是曲軸一半。決定哪一缸在什麼時候點火。|Ford 規格表只列離心提前，沒有真空提前。原廠點火正時為上死點前 12°。
 distshaft|elec|分電盤軸|Distributor shaft|軸上八個凸角負責頂開白金，下端再帶動機油泵。|檢查軸襯晃動，晃動會讓點火時間飄移。
 rotor|elec|分火頭|Rotor|旋轉時把高壓電依序送到各缸的接點。|原稿第一階段列為更換。
-points|elec|雙白金接點|Dual points|機械開關。打開的瞬間切斷線圈電流，引發高壓。兩組接點可延長線圈充電時間。|調整間隙與閉角。久放表面氧化，發動不了先看這裡。
+points|elec|雙白金接點|Dual points|機械開關。打開的瞬間切斷線圈電流，引發高壓。兩組接點可延長線圈充電時間。|原廠間隙 0.018–0.022 吋、閉角 32–35°。久放表面氧化，發動不了先看這裡。
 condenser|elec|電容器|Condenser|吸收接點打開時的火花，保護白金並讓磁場快速崩潰。|便宜但壞了就不發動，備一顆。
 distcap|elec|分電盤蓋|Distributor cap|中央進高壓電，周圍八個接點通往各缸。|裂紋與受潮會讓高壓電亂跳。
-plugwire|elec|高壓線|Spark plug wire|點火順序 1-5-4-2-6-3-7-8。第 1–4 缸在乘客側，第 5–8 缸在駕駛側。|拆之前逐條標號。裝錯順序會回火。
-plug|elec|火星塞|Spark plug|高壓電跳過電極間隙，點燃油氣。|原稿建議保留舊火星塞作第一次試發動。拆下後的顏色能看出各缸燃燒狀況。
+plugwire|elec|高壓線|Spark plug wire|點火順序 1-5-4-2-6-3-7-8。第 1–4 缸在乘客側，第 5–8 缸在駕駛側。|拆之前逐條標號，裝錯順序會回火。原廠 HI-PO 用鋼芯線，其他引擎用電阻線。
+plug|elec|火星塞|Spark plug|高壓電跳過電極間隙，點燃油氣。|原廠為 Autolite BF-32，間隙 0.032–0.036 吋。原稿建議保留舊火星塞作第一次試發動，拆下後的顏色能看出各缸燃燒狀況。
 coil|elec|點火線圈|Ignition coil|把 12V 變成上萬伏特。|注意鎮流電阻線，直接給 12V 會燒白金。
 waterpump|cool|水泵|Water pump|把水箱下方較冷的水推進缸體。|久放後軸封容易漏，下方小孔滴水就是要換。
 impeller|cool|水泵葉輪|Impeller|與風扇同軸，用離心力推動冷卻水。|拆下時檢查葉片腐蝕。
 fanpulley|cool|風扇皮帶盤|Fan pulley|由曲軸皮帶帶動。|檢查 V 槽磨耗。
-fan|cool|風扇|Cooling fan|低速或塞車時，靠它把空氣吸過水箱。模型畫固定式風扇。|原稿第二階段目標是走走停停不過熱，風扇、導風罩與水箱要一起看。
+fan|cool|風扇|Cooling fan|低速或塞車時，靠它把空氣吸過水箱。HI-PO 是固定式四葉風扇，葉片間距不相等。|原稿第二階段目標是走走停停不過熱，風扇、導風罩與水箱要一起看。
 fanbelt|cool|V 型皮帶|Fan belt|同時帶動水泵、風扇與發電機。|斷掉會同時失去冷卻與充電。
 thermostat|cool|節溫器|Thermostat|冷車時關閉，讓引擎快點熱起來。到工作溫度才放水去水箱。|便宜，沖洗水路時一起換。
 thermohousing|cool|出水口|Thermostat housing|連接上水管。|接合面腐蝕會漏水。
@@ -122,24 +122,24 @@ altpulley|elec|發電機皮帶盤與風扇|Alternator pulley|轉速比曲軸快�
 starter|elec|起動馬達|Starter motor|用大電流帶動飛輪，讓引擎轉到能自行燃燒的轉速。|先手轉引擎確認沒卡死，再用起動馬達。
 bendix|elec|起動馬達齒輪|Starter drive|起動時推出去咬住飛輪齒圈，發動後自動退回。|空轉或磨齒聲多半是這裡。
 enginemount|engine|引擎腳|Engine mount|橡膠夾層，托住引擎並吸收震動。|橡膠斷裂時，急加速引擎會抬起。
-pcv|engine|曲軸箱通風|PCV hose|把竄氣導回進氣歧管再燒掉。|軟管老化會漏真空。原稿列入檢查。
+pcv|engine|曲軸箱通風|PCV hose|把曲軸箱的竄氣排出去。模型畫的是把竄氣導回進氣系統的軟管。|Ford 規格表把直接排到大氣列為標準，導回進氣是選配。這台裝哪一種要看實車，若有軟管就檢查老化漏氣。
 flywheel|clutch|飛輪|Flywheel|鎖在曲軸尾端，儲存動能讓轉動平順，也是離合器的摩擦面。|外圈齒圈供起動馬達使用，看有無缺齒。
-pressureplate|clutch|壓盤|Pressure plate|彈簧把離合器片緊壓在飛輪上。|車主談大馬力改裝車時提到 90 磅力的離合器，這台車的踏板力還沒量過。踏板沉重主要來自這裡的彈簧與連桿。
+pressureplate|clutch|壓盤|Pressure plate|彈簧把離合器片緊壓在飛輪上。HI-PO 的壓力為 1,611 磅，其他 V8 是 1,269 磅。|車主談大馬力改裝車時提到 90 磅力的離合器，這台車的踏板力還沒量過。踏板沉重主要來自這裡的彈簧與連桿。
 fingers|clutch|壓盤撥爪|Release fingers|被釋放軸承推動時，像槓桿一樣把壓盤拉開。|三支高度要一致，否則起步會抖。
 clutchdisc|clutch|離合器片|Clutch disc|夾在飛輪與壓盤之間，中央花鍵套在變速箱輸入軸上。小彈簧緩衝起步衝擊。|久放可能鏽黏在飛輪上，踩下踏板仍無法分離。
 releasebearing|clutch|釋放軸承|Release bearing|踩離合器時往前移動，推旋轉中的撥爪。|踩下時有尖銳聲，多半是它。
 clutchfork|clutch|離合器撥叉|Clutch fork|把外側連桿的動作轉成軸承的前後移動。|防塵套破裂會進水進灰。
-bellhousing|clutch|鐘形殼|Bellhousing|連接引擎與變速箱，包住飛輪與離合器。|早期 289 是 5 螺栓、1964 年 8 月後多為 6 螺栓，配件選購前要數清楚。
+bellhousing|clutch|鐘形殼|Bellhousing|連接引擎與變速箱，包住飛輪與離合器。|早期 289 用五顆螺栓，1964 年 8 月後多為六顆。Fastback 約在那時才開始生產，所以模型畫六顆，訂料前仍要數一次。
 zbar|clutch|離合器平衡桿|Equalizer bar (Z-bar)|純機械連桿。橫跨引擎與車體，把踏板力量送到撥叉。|襯套磨耗會讓踏板行程變虛。
 clutchpedal|clutch|離合器踏板|Clutch pedal|踩下時切斷引擎與變速箱的連結。|檢查踏板支架與回位彈簧。
 inputshaft|trans|輸入軸與常嚙齒輪|Input shaft|離合器片帶著它轉。永遠咬著下方副軸，也能與第四檔直接鎖定。|前軸承磨耗會在踩放離合器時改變噪音。
-cluster|trans|副軸齒輪組|Cluster gear|一整根鑄成的多齒輪，把動力傳給上方各檔齒輪。只要離合器接合就會一直轉。|齒面剝落會在放出的齒輪油裡看到碎屑。
-gear1|trans|一檔齒輪|1st gear|平時在主軸上空轉，被同步器鎖住才帶動主軸。近比版 2.32:1。|K-code 多為近比變速箱，但不是絕對，以標牌和第二檔齒數核對。
+cluster|trans|副軸齒輪組|Cluster gear|一體的多段齒輪，隨時把動力分給上方各檔齒輪。離合器接合時它就會轉。|齒面剝落會在放出的齒輪油裡看到碎屑。
+gear1|trans|一檔齒輪|1st gear|平時在主軸上空轉，被同步器鎖住才帶動主軸。近比版 2.32:1。|Ford 規格表記載 HI-PO 標配近比版。變速箱可能換過，仍要核對標牌與二檔齒數。
 gear2|trans|二檔齒輪|2nd gear|近比版 1.69:1。28 齒是近比、31 齒是寬比。|不開箱時，用標牌判斷。
 gear3|trans|三檔齒輪|3rd gear|近比版 1.29:1。|同步環磨耗會在降檔時磨齒。
-gearR|trans|倒檔齒輪|Reverse gear|沿主軸滑動，咬住惰輪。多經過一顆齒輪，轉向就反了。|倒檔沒有同步器，要停穩再入檔。
-idlerR|trans|倒檔惰輪|Reverse idler|夾在副軸與倒檔齒輪之間，唯一作用是反轉方向。|長年硬入檔會讓齒端磨圓。
-mainshaft|trans|主軸|Main shaft|輸出動力到傳動軸。轉速等於引擎轉速除以檔位齒比。|早期 25 齒輸出軸有問題，後來改成 28 齒。買傳動軸接頭前先數。
+gearR|trans|倒檔齒輪|Reverse gear|套在惰輪上，往前滑就咬住一、二檔同步器滑套外圈的齒。多經過一顆齒輪，轉向就反了。|倒檔沒有同步器，要停穩再入檔。
+idlerR|trans|倒檔惰輪|Reverse idler|一直與副軸咬合，並帶著倒檔滑動齒輪轉。作用是反轉方向。|長年硬入檔會讓齒端磨圓。
+mainshaft|trans|主軸|Main shaft|輸出動力到傳動軸。轉速等於引擎轉速除以檔位齒比。|早期 25 齒槽的輸出軸有問題，後來改成 28 齒槽。買傳動軸接頭前先數。
 synchro|trans|同步器|Synchronizer|先用錐面摩擦讓齒輪與主軸同速，再用滑套鎖死。四個前進檔都有。|換檔磨齒時，先確認離合器有完全分離，再懷疑同步環。
 shiftfork|trans|換檔撥叉|Shift fork|卡在同步器滑套的溝槽，推它前後移動。|磨耗會讓檔位跳脫。
 transcase|trans|變速箱殼體|Toploader case|檢修蓋在上方，這就是 Toploader 名稱的由來。|標牌與鑄號可核對是否原配。原稿要換變速箱油。
@@ -155,13 +155,13 @@ ujointR|final|後萬向接頭|Rear U-joint|後軸隨路面跳動，角度一直�
 axlehousing|final|後軸殼|Axle housing|整支實心後軸，左右輪連動。|車輪軸承與油封漏油會沾到煞車蹄片。
 thirdmember|final|差速器總成座|Third member|從前方整顆拆下的設計，換齒比或修差速器不必在車底調整。|這是維修好消息。整顆拆下送修即可。
 pinion|final|小齒輪|Drive pinion|傳動軸帶動它，再帶動環齒輪。位置比車軸中心低。|齒輪油變質會先傷這裡。
-ringgear|final|環齒輪|Ring gear|把動力轉 90° 並減速。3.50 表示傳動軸轉 3.5 圈，車輪轉 1 圈。|原稿寫 8.75 吋。後軸標牌才能確認實際規格。
-diffcase|final|差速器殼|Differential case|跟著環齒輪轉，帶著十字軸與行星齒輪。限滑或鎖定機構也裝在這裡。|原稿說鎖定機構故障。HiPo 論壇有人主張 1965 年 HiPo 出廠沒有限滑選項，所以這組可能是後來改裝。先看標牌再談修復。
+ringgear|final|環齒輪|Ring gear|把動力轉 90° 並減速。3.50 表示傳動軸轉 3.5 圈，車輪轉 1 圈。|原稿寫 8.75 吋，與 Ford 規格表的 HI-PO 欄位一致。一般人說的 K-code「9 吋後軸」是指這個後軸家族。HI-PO 標配齒比是 3.89，3.50 與 4.11 為選配。
+diffcase|final|差速器殼|Differential case|跟著環齒輪轉，帶著十字軸與行星齒輪。限滑或鎖定機構也裝在這裡。|原稿說鎖定機構故障。Ford 規格表的限滑欄位是空白，HiPo 論壇也有人說 1965 年 HiPo 沒有這個選項，所以可能是後來改裝。看車門資料牌的後軸代碼：3.50 開放式為 5，限滑為 E，再核對後軸標牌。
 spiderpin|final|行星齒輪軸|Differential pin|推著兩顆行星齒輪公轉。|磨耗會產生起步撞擊聲。
 spider|final|行星齒輪|Spider gear|直行時只公轉、不自轉。轉彎時自轉，讓外側輪轉得比內側快。|開放式差速器只要有一輪打滑，另一輪也沒力。
 sidegear|final|半軸齒輪|Side gear|各接一支半軸，由行星齒輪帶動。|花鍵磨耗會有間隙。
 axleshaft|final|半軸|Axle shaft|把差速器的動力送到車輪，外端法蘭鎖輪圈。K-code 後軸一般為 28 齒。|拆下時檢查花鍵扭曲。
-leafspring|susp|板片彈簧|Leaf spring|多片鋼板疊起。同時負責彈性、定位後軸與承受驅動扭力。|左右高度不同，代表疲乏或斷片。
+leafspring|susp|板片彈簧|Leaf spring|每側四片鋼板疊起，長 53 吋。同時負責彈性、定位後軸與承受驅動扭力。|左右高度不同，代表疲乏或斷片。
 ubolt|susp|U 型螺栓與底板|U-bolts and plate|把後軸夾在板片彈簧上。|拆過就換新，按規定扭力鎖緊。
 shackle|susp|彈簧吊耳|Spring shackle|彈簧壓平時會變長，吊耳擺動吸收長度變化。|襯套老化會讓車尾飄。
 shockR|susp|後避震器|Rear shock|用油的阻力吸收彈簧來回晃動。|原稿四支都要更新。Koni 仍未決定。
@@ -171,27 +171,27 @@ strutrod|susp|下臂拉桿|Strut rod|從下臂斜拉到車頭，擋住車輪前�
 coilspring|susp|前螺旋彈簧|Coil spring|撐住車頭重量，上端頂在避震塔。|拆卸有致命風險，一定要用正確的彈簧壓縮器。
 shockF|susp|前避震器|Front shock|從避震塔上方穿過彈簧中央，接到上控制臂彈簧座。|從引擎室上方就能拆，屬於簡單工項。
 balljoint|susp|球接頭|Ball joint|讓車輪既能上下動，也能左右轉。|頂起車輪上下搖，有間隙就換。
-swaybar|susp|前防傾桿|Front sway bar|轉彎時一側壓縮，它扭轉起來把另一側也往下帶，減少側傾。|原稿提到前後防傾桿，但這代原廠是否配後防傾桿要核對實車。
+swaybar|susp|前防傾桿|Front sway bar|轉彎時一側壓縮，它扭轉起來把另一側也往下帶，減少側傾。|HI-PO 前桿直徑 0.84 吋。Ford 規格表記載原廠沒有後防傾桿，原稿提到的後桿若存在，就是加裝品。
 swaylink|susp|防傾桿連桿|Sway bar link|接到下控制臂。|橡膠墊壞了會喀喀響，便宜好換。
 spindle|steer|轉向節|Spindle|車輪的旋轉軸，也是轉向拉桿、煞車卡鉗的安裝座。|V8 與直六不通用。
 steeringwheel|steer|方向盤|Steering wheel|三輻式方向盤。沒有動力輔助時，大直徑能省力。|裂紋可修補，不必急著換。
-steeringshaft|steer|轉向軸|Steering shaft|從方向盤直通轉向機。早期車沒有潰縮設計。|正面撞擊時的已知風險，是否改裝由車主決定。
+steeringshaft|steer|轉向軸|Steering shaft|從方向盤直通轉向機。早期車沒有吸收撞擊能量的轉向柱。|正面撞擊時的已知風險，是否改裝由車主決定。
 column|steer|轉向柱外管|Steering column|固定轉向軸，方向燈撥桿也在上面。|方向燈自動回位件容易斷。
 worm|steer|蝸桿與滾珠螺帽|Worm and ball nut|方向盤轉很多圈，只讓搖臂轉一點，用圈數換力量。|過緊調整會卡在中間位置。
-steeringbox|steer|轉向機|Steering box|循環滾珠式。內部以機油或油脂潤滑。|先查油位與固定螺栓，再考慮調整間隙。
+steeringbox|steer|轉向機|Steering box|循環滾珠式，內部有潤滑。原廠手動轉向從一邊打到底要轉 4.64 圈。|先查油位與固定螺栓，再考慮調整間隙。
 sector|steer|扇形齒軸|Sector shaft|被滾珠螺帽帶動，輸出到搖臂。|下方油封漏油很常見。
 pitman|steer|轉向搖臂|Pitman arm|把旋轉變成左右擺動。|要用專用拉拔器拆。
 idlerarm|steer|惰臂|Idler arm|在乘客側撐住中央拉桿，與搖臂對稱擺動。|老 Mustang 方向虛位的常見來源。
 centerlink|steer|中央拉桿|Center link|把左右輪連在一起。|接頭防塵套破裂就會磨耗。
 tierod|steer|橫拉桿|Tie rod|推拉轉向節臂。中間套管可調長度，用來調前束。|換完一定要做四輪定位。
 pads|brake|來令片|Brake pads|兩片夾住碟盤，用摩擦把車速變成熱。|原稿第一階段列為更換。
-disc|brake|前煞車碟盤|Brake rotor|隨車輪轉動，中間有通風道散熱。直徑約 11.3 吋。|原稿要車修碟盤面，先量厚度是否還在下限以上。
+disc|brake|前煞車碟盤|Brake rotor|隨車輪轉動，中間有通風道散熱。直徑約 11.3 吋。原廠標配前後都是鼓煞，前碟煞是選配。|先確認這台車真的裝碟煞。原稿要車修碟盤面，先量厚度是否還在下限以上。
 caliper|brake|四活塞卡鉗|4-piston caliper|Kelsey-Hayes 固定式卡鉗，左右各兩顆活塞同時夾住碟盤。|久放活塞容易鏽卡。可整修或換不鏽鋼襯套。
 calpiston|brake|卡鉗活塞|Caliper piston|油壓推出，壓住來令片。放開踏板靠油封彈性退回。|表面有鏽坑就會漏油。
 hubF|wheel|前輪轂|Front hub|支撐碟盤與輪圈，V8 是五孔。|檢查螺柱螺紋。
 wheelbearing|wheel|前輪軸承|Wheel bearing|內外兩顆錐形滾子軸承。|久放油脂會乾，拆下清洗重新上油。
-brakehose|brake|煞車軟管|Brake hose|連接車體硬管與會移動的車輪。|外表完好也可能內部脹塞，全部換新。
-drum|brake|後煞車鼓|Brake drum|隨車輪轉動，蹄片從內側往外撐開摩擦。|原稿要車修內面，先量直徑上限。
+brakehose|brake|煞車軟管|Brake hose|連接車體硬管與會移動的車輪。前輪各一條，後軸中央一條。|外表完好也可能內部脹塞，全部換新。
+drum|brake|後煞車鼓|Brake drum|隨車輪轉動，蹄片從內側往外撐開摩擦。|原廠直徑 10 吋。原稿要車修內面，先量直徑上限。
 backplate|brake|煞車底板|Backing plate|固定分泵、蹄片與彈簧。|蹄片接觸點磨出凹槽會卡住。
 shoes|brake|煞車蹄片|Brake shoes|被分泵往兩側推開，貼住煞車鼓。|原稿列為更換。
 wheelcyl|brake|後輪分泵|Wheel cylinder|把油壓變成往兩側的推力。|久放必查漏油。原稿要整修。
@@ -200,10 +200,10 @@ brakepedal|brake|煞車踏板|Brake pedal|用槓桿把腳力放大，推動總�
 mastercyl|brake|煞車總泵|Master cylinder|把踏板力變成油壓。1965 年為單迴路設計，一處漏油就可能全車失去煞車。|本車安全第一優先。原稿要整修。可與師傅討論改雙迴路，屬可復原的改裝。
 mcpiston|brake|總泵活塞|Master cylinder piston|被推桿推動，壓縮煞車油。|皮碗老化會內漏。
 brakeline|brake|煞車硬管|Brake line|把油壓送到四輪。|內鏽看不到。原稿只寫用空氣吹通，請師傅評估是否直接換新。
-parkbrake|brake|手煞車|Parking brake|拉桿經鋼索拉動後輪蹄片，與油壓系統分開。|鋼索常鏽死在套管裡。
+parkbrake|brake|手煞車|Parking brake|儀表板下方、轉向柱左側的 T 型拉把，經鋼索拉動後輪蹄片，與油壓系統分開。|鋼索常鏽死在套管裡。
 gaspedal|fuel|油門踏板|Accelerator pedal|經連桿打開化油器節氣門。|確認地毯不會卡住踏板。
-tire|wheel|輪胎|Tire|四片巴掌大的接地面積，決定加速、煞車與轉彎的極限。|不論胎紋，久放輪胎都要換。原稿胎規寫法前後不一致，下單前要核對。
-rim|wheel|輪圈|Wheel|模型畫五輻鋼圈示意，實車樣式未確認。|原稿稱五只原廠輪圈都在，要清潔整修。
+tire|wheel|輪胎|Tire|四片巴掌大的接地面積，決定加速、煞車與轉彎的極限。|原廠 HI-PO 胎規是 6.95-14。原稿胎規寫法前後不一致，下單前要核對。不論胎紋，久放輪胎都要換。
+rim|wheel|輪圈|Wheel|模型畫五輻鋼圈示意，實車樣式未確認。|原廠為 14×5 吋。原稿稱五只原廠輪圈都在，要清潔整修。
 lugnut|wheel|輪圈螺帽|Lug nut|五顆，錐面讓輪圈自動置中。|行駛約 80 公里後要再鎖一次。
 radiator|cool|水箱|Radiator|熱水流過扁管，散熱片把熱交給空氣。|原稿想從三排改成四排管。換下的原件要保留，符合 Survivor 路線。
 radcap|cool|水箱蓋|Radiator cap|維持壓力，讓水的沸點升高。|熱車絕對不要打開。
@@ -217,15 +217,15 @@ fillerneck|fuel|加油管|Filler neck|從車尾中央斜向進入油箱。|橡�
 fuelfeed|fuel|車底主油管|Main fuel line|沿車底從油箱走到引擎室。|原稿要用空氣吹通並換所有橡膠段。
 headpipe|exh|前段排氣管|Head pipe|接在歧管下方。|檢查法蘭與墊片漏氣。
 hpipe|exh|H 型連通管|H-pipe|左右排氣互通，平衡壓力脈衝，聲音也比較柔和。|焊道裂開會漏氣。
-muffler|exh|消音器|Muffler|用腔室與反射抵消聲波。模型位置為示意。|從內部鏽起，敲擊聽聲音。
+muffler|exh|消音器|Muffler|用腔室與反射抵消聲波。模型簡化成左右各一顆。|K-code 的原廠排氣依生產時期不同：較早的是兩顆共鳴器加一顆橫置消音器，後來改過。先查門牌日期再訂料。
 tailpipe|exh|尾管|Tailpipe|越過後軸上方通到車尾。|注意與油箱、煞車管的距離。
 hanger|exh|排氣吊架|Hanger|橡膠吊帶，允許引擎晃動。|斷裂會讓排氣管敲底盤。
 battery|elec|電瓶|Battery|提供起動大電流。12V、負極接地。|先不要接。確認線束沒有短路後，再加保險絲測試。
 solenoid|elec|起動繼電器|Starter solenoid|鑰匙只控制小電流，由它接通大電流。Ford 把它裝在內葉子板上。|喀一聲但馬達不轉，先量電瓶與接點。
-regulatorV|elec|電壓調節器|Voltage regulator|控制發電機輸出，避免過充。|更換時要確認接地。
+regulatorV|elec|電壓調節器|Voltage regulator|控制發電機輸出，避免過充。|原廠位置在駕駛側水箱架上。更換時要確認接地。
 cables|elec|電瓶線|Battery cables|粗線承受起動電流。|接頭清到見亮，接地一樣重要。
 harness|elec|主線束|Wiring harness|車頭、儀表台、車尾三段。|絕緣硬化脆裂時不要硬扯，分段更換。
-fusebox|elec|保險絲盒|Fuse box|各迴路的保護。|接點氧化會造成間歇故障。
+fusebox|elec|保險絲盒|Fuse box|保護大部分迴路。頭燈和雨刷另用斷路器，不走保險絲。|接點氧化會造成間歇故障。
 ignswitch|elec|點火開關|Ignition switch|供電給點火系統，轉到底時觸發起動繼電器。|鑰匙可能還是原配，先打備份。
 horn|elec|喇叭|Horn|一高一低兩顆。|驗車項目，確認接地。
 `.trim().split('\n').map(l => l.split('|'));
@@ -252,7 +252,7 @@ const TOURS = [
     ['化油器混合油氣', '空氣從濾芯四周進入，往下流過四個喉管，把汽油吸出來霧化。踩油門就是打開底部的節氣門片。', { show: ['carb', 'throttleplate', 'throttlelink', 'intake', 'airfilter', 'fuelpump', 'fuelline', 'choke'], ghost: ['aircleaner', 'head', 'block'], cam: [[72, 50, 34], [44, 29, 0]], flows: ['air', 'fuel'], labels: ['airfilter', 'carb', 'throttleplate', 'intake'] }],
     ['廢氣往後排', '兩側歧管各收集四缸廢氣，經 H 型管平衡，再過消音器，從後軸上方繞到車尾。', { cam: [[30, 95, 190], [-24, 10, 0]], flows: ['exh'], labels: ['exhmanifold', 'hpipe', 'muffler', 'tailpipe'] }]] },
   { id: 'spark', zh: '點火系統', sub: '雙白金怎麼控制火花', show: ['battery', 'solenoid', 'cables', 'coil', 'distributor', 'distshaft', 'rotor', 'points', 'condenser', 'plugwire', 'plug', 'ignswitch'], ghost: ['block', 'head', 'distcap', 'piston'], cam: [[92, 52, 44], [50, 26, 2]], demo: { rpm: 300, gas: 1 }, flows: ['ign'], steps: [
-    ['低壓電到線圈', '鑰匙打開後，電瓶的 12V 流過點火線圈，在裡面建立磁場。', { labels: ['battery', 'ignswitch', 'coil'] }],
+    ['低壓電到線圈', '鑰匙打開、白金閉合時，電瓶的電經過一段電阻線流進點火線圈，在裡面建立磁場。', { labels: ['battery', 'ignswitch', 'coil'] }],
     ['白金打開的瞬間', '分電盤軸上的凸角頂開接點，電流中斷，線圈磁場崩潰，感應出上萬伏特。雙白金讓線圈在高轉速仍有足夠充電時間。', { show: ['distshaft', 'rotor', 'points', 'condenser', 'distributor'], ghost: ['distcap'], cam: [[66, 36, 12], [52, 27.5, .4]], labels: ['points', 'condenser', 'rotor'] }],
     ['分火頭送到正確汽缸', '分火頭以曲軸一半的速度旋轉，把高壓電依 1-5-4-2-6-3-7-8 送出。看高壓線亮起的順序，與汽缸燃燒同步。', { cam: [[56, 72, 6], [44, 26, 0]], cyl: 1, hv: 1, labels: ['rotor'] }]] },
   { id: 'oil', zh: '機油潤滑', sub: '發動前最該顧的系統', show: ['oilpump', 'oilpickup', 'oilfilter', 'crank', 'camshaft', 'lifter', 'pushrod', 'rocker', 'mainbearing', 'rodbearing', 'dipstick', 'distshaft'], ghost: ['block', 'oilpan', 'head'], cam: [[80, 20, -52], [44, 17, 0]], demo: { rpm: 600 }, flows: ['oil'], steps: [
@@ -270,12 +270,12 @@ const TOURS = [
     ['齒輪一直咬著', '前進檔的齒輪永遠互相咬合。沒入檔時，它們在主軸上空轉。換檔不是把齒輪推去咬合，而是用同步器把其中一顆鎖到主軸上。', { demo: { rpm: 260, gear: 'N' }, labels: ['inputshaft', 'cluster', 'mainshaft'] }],
     ['一檔：慢但有力', '輸入軸帶副軸，副軸小齒輪帶動大的一檔齒輪。輸入轉 2.32 圈，輸出才轉 1 圈，扭力也放大約 2.32 倍。', { demo: { rpm: 260, gear: '1' }, labels: ['gear1', 'cluster', 'synchro'] }],
     ['四檔：直接連通', '同步器往前滑，把輸入軸與主軸直接鎖在一起，速比 1:1。副軸還在轉，但不傳動力。', { demo: { rpm: 260, gear: '4' }, labels: ['synchro', 'inputshaft', 'mainshaft'] }],
-    ['倒檔：多一顆齒輪', '惰輪夾在中間，讓主軸反轉。倒檔沒有同步器，所以要停穩才入檔。', { demo: { rpm: 260, gear: 'R' }, labels: ['idlerR', 'gearR'] }]] },
+    ['倒檔：多一顆齒輪', '惰輪一直跟著副軸轉。入倒檔時，它上面的滑動齒輪往前咬住一、二檔滑套外圈，讓主軸反轉。倒檔沒有同步器，所以要停穩才入檔。', { demo: { rpm: 260, gear: 'R' }, labels: ['idlerR', 'gearR'] }]] },
   { id: 'diff', zh: '後軸與差速器', sub: '這台車已知故障的位置', show: ['driveshaft', 'ujointR', 'pinion', 'ringgear', 'diffcase', 'spider', 'spiderpin', 'sidegear', 'axleshaft'], ghost: ['axlehousing', 'thirdmember', 'tire', 'drum'], cam: [[-22, 30, 26], [-52, 12, 0]], demo: { rpm: 420, gear: '2' }, steps: [
     ['轉 90 度再減速', '小齒輪帶動環齒輪。後軸比 3.50，傳動軸轉 3.5 圈，車輪才轉 1 圈。', { labels: ['pinion', 'ringgear', 'driveshaft'] }],
     ['直行：行星齒輪不自轉', '左右輪同速，行星齒輪只跟著差速器殼公轉，像一塊固定的楔子推著兩支半軸。', { cam: [[-38, 26, 20], [-54, 12.6, 1]], labels: ['spider', 'sidegear', 'spiderpin'] }],
     ['轉彎：左右輪不同速', '外側輪走的路比較長。行星齒輪開始自轉，把多出來的轉速分給外側。', { cam: [[-38, 26, 20], [-54, 12.6, 1]], demo: { rpm: 420, gear: '2', diff: .45 }, labels: ['spider', 'sidegear', 'axleshaft'] }],
-    ['單輪打滑：鎖定機構的用途', '開放式差速器遇到一輪打滑，動力全跑去打滑那側，車子不動。鎖定或限滑機構就是用來避免這件事。原稿說這台的鎖定機構故障，壞法不同，症狀可能是退化成這樣，也可能是轉彎跳動。', { cam: [[-20, 34, 50], [-54, 12, 6]], demo: { rpm: 420, gear: '2', diff: 1 }, labels: ['diffcase', 'tire'] }]] },
+    ['單輪打滑：鎖定機構的用途', '開放式差速器遇到一輪打滑，動力全跑去打滑那側，車子不動。鎖定或限滑機構就是用來避免這件事。原稿說這台的鎖定機構故障。摩擦片式的限滑磨耗後，通常會退化成這樣。機械鎖定式壞掉時，轉彎可能跳動。', { cam: [[-20, 34, 50], [-54, 12, 6]], demo: { rpm: 420, gear: '2', diff: 1 }, labels: ['diffcase', 'tire'] }]] },
   { id: 'steer', zh: '轉向', sub: '圈數換力量', show: all('steer'), ghost: ['tire', 'rim', 'lca', 'uca', 'oilpan'], cam: [[-4, 50, -52], [36, 16, -4]], demo: { rpm: 0, steer: 'osc' }, steps: [
     ['從方向盤到轉向機', '方向盤直接轉動蝸桿。蝸桿與滾珠螺帽把很多圈的旋轉，變成搖臂的小角度擺動。', { labels: ['steeringwheel', 'steeringshaft', 'worm', 'pitman'] }],
     ['拉桿推動兩側車輪', '搖臂推中央拉桿左右移動，乘客側的惰臂負責撐住另一端，再由橫拉桿推轉向節。任何一個球頭鬆動，方向盤都會有虛位。', { cam: [[14, 44, 0], [46, 9, 0]], labels: ['pitman', 'idlerarm', 'centerlink', 'tierod', 'spindle'] }]] },
@@ -285,7 +285,7 @@ const TOURS = [
     ['後懸吊：板片彈簧', '一整支後軸掛在兩組板片彈簧上。彈簧壓平會變長，後端吊耳跟著擺動。', { cam: [[-20, 30, 74], [-54, 13, 8]], labels: ['leafspring', 'shackle', 'shockR', 'ubolt'] }]] },
   { id: 'brake', zh: '煞車', sub: '單迴路是最大風險', show: all('brake'), ghost: ['tire', 'floor'], cam: [[62, 66, -92], [4, 14, 0]], demo: { rpm: 0, brake: 'osc', roll: 1 }, flows: ['brake'], steps: [
     ['腳力變成油壓', '踏板槓桿推動總泵活塞，煞車油幾乎不可壓縮，壓力同時傳到四輪。', { cam: [[60, 48, -46], [30, 22, -12]], labels: ['brakepedal', 'mastercyl', 'mcpiston', 'brakeline'] }],
-    ['前輪：碟煞', '固定式卡鉗左右各兩顆活塞，兩片來令同時夾住碟盤。', { ghost: ['tire', 'rim'], show: ['disc', 'caliper', 'pads', 'calpiston', 'brakehose', 'hubF', 'spindle'], cam: [[34, 26, 50], [53, 13, 25]], labels: ['disc', 'caliper', 'pads', 'calpiston'] }],
+    ['前輪：碟煞（選配）', '原廠標配是鼓煞，模型依原稿畫選配的前碟煞。固定式卡鉗左右各兩顆活塞，兩片來令同時夾住碟盤。', { ghost: ['tire', 'rim'], show: ['disc', 'caliper', 'pads', 'calpiston', 'brakehose', 'hubF', 'spindle'], cam: [[34, 26, 50], [53, 13, 25]], labels: ['disc', 'caliper', 'pads', 'calpiston'] }],
     ['後輪：鼓煞', '分泵把兩片蹄片往外撐，貼住旋轉的煞車鼓內壁。放開後由彈簧拉回。', { show: ['shoes', 'wheelcyl', 'drumsprings', 'backplate', 'axleshaft'], ghost: ['drum', 'tire'], cam: [[-46, 22, 60], [-54, 13, 24]], labels: ['shoes', 'wheelcyl', 'drumsprings'] }],
     ['為什麼先處理總泵', '這是單迴路系統。任何一條管路、軟管或分泵漏油，四個輪子可能同時失去油壓。恢復行駛前，煞車的順位應該在引擎之前。', { labels: ['mastercyl', 'brakehose', 'wheelcyl', 'parkbrake'] }]] },
   { id: 'start', zh: '起動與充電', sub: '轉鑰匙後發生什麼', show: ['battery', 'solenoid', 'cables', 'starter', 'bendix', 'flywheel', 'alternator', 'altpulley', 'fanbelt', 'regulatorV', 'ignswitch', 'crankpulley'], ghost: ['block', 'crank', 'bellhousing'], cam: [[78, 58, 74], [54, 20, 8]], demo: { rpm: 180, crank: 1 }, flows: ['start'], steps: [
@@ -297,7 +297,7 @@ const TOURS = [
 // 車況：依車主原稿與既有筆記整理
 const STATUS = [
   ['已知問題', [
-    ['後軸鎖定機構故障', ['diffcase', 'ringgear', 'spider', 'sidegear'], '原稿記為 8.75 吋、3.50 鎖定式後軸。先讀後軸標牌，確認是不是原配。'],
+    ['後軸鎖定機構故障', ['diffcase', 'ringgear', 'spider', 'sidegear'], '原稿記為 8.75 吋、3.50 鎖定式後軸。8.75 吋與 Ford 規格表相符，但該表沒有列限滑配備。先讀車門資料牌與後軸標牌，確認是不是原配。'],
     ['駕駛側三角窗破損', ['ventL'], '第一階段更換。乘客側可當樣本。'],
     ['鍍鉻件輕微表面鏽', ['bumperF', 'bumperR', 'grille', 'scoop', 'rockermold'], '先清潔評估，再決定是否重鍍。'],
     ['橡膠件老化', ['hoseU', 'hoseL', 'heaterhose', 'brakehose', 'weather'], '車主說橡膠件與墊片需要更換。兩份規劃稿點名水管、油管、煞車管與門窗膠條。']]],
