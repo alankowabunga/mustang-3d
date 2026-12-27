@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1965 Mustang 3D 解剖</title>
+<meta name="claude:search" content="Interactive 3D cutaway of a black 1965 Ford Mustang Fastback with the 289 HI-PO V8 and four-speed Toploader, with text in Traditional Chinese, English or both side by side. Click any of over 200 kinds of parts to read what it does, explode the car, follow animated tours of the engine, clutch, gearbox, differential, steering and brakes, or drive it with a clutch and gear lever. Also called a car anatomy viewer or exploded view.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5d9d7,#3b4346);--pane:light-dark(#fbfbf9,#16191a);--ink:light-dark(#16191a,#eef0ee);--mute:light-dark(#565d5e,#a5adad);--line:light-dark(#d3d7d5,#343a3c);--soft:light-dark(#ecefed,#22272a);--red:light-dark(#c42a1c,#f0604f);--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC",system-ui,sans-serif;overflow:hidden}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 372px;height:100%}
+#view{position:relative;overflow:hidden;touch-action:none}#view canvas{display:block;position:absolute;inset:0}
+h1{position:absolute;left:20px;top:14px;margin:0;font:700 34px/1.05 "Barlow Condensed","Noto Sans TC",sans-serif;pointer-events:none}
+h1 small{display:block;font:500 14px/1.5 "Noto Sans TC",sans-serif;color:var(--mute);margin-top:4px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);background:var(--pane);border-radius:6px;min-height:40px;padding:4px 12px}
+button:hover{border-color:var(--ink)}button[aria-pressed=true],button[aria-selected=true]{background:var(--ink);color:var(--pane);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+#tools{position:absolute;left:16px;right:16px;bottom:14px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;pointer-events:none}
+#tools>*{pointer-events:auto;background:var(--pane);border-radius:8px;padding:5px 8px;display:flex;align-items:center;gap:6px;font-size:14px}
+#tools button{min-height:34px;padding:2px 10px;border-color:transparent;background:none}#tools button[aria-pressed=true]{background:var(--ink)}
+input[type=range]{accent-color:var(--red);width:86px;height:34px;margin:0}
+select{background:var(--soft);border:1px solid var(--line);border-radius:6px;min-height:34px;padding:0 6px}
+#side{background:var(--pane);display:flex;flex-direction:column;border-left:1px solid var(--line);height:100%;overflow:hidden}
+#tabs{display:flex;border-bottom:1px solid var(--line);flex:none}#tabs button{flex:1;border:0;border-radius:0;min-height:52px;background:none;font-weight:500;padding:0;border-bottom:3px solid transparent}#tabs button[aria-selected=true]{color:var(--red);border-bottom-color:var(--red);background:none}
+#body{overflow-y:auto;flex:1;padding:16px 18px 28px;overscroll-behavior:contain}
+h2{font-size:20px;line-height:1.35;margin:0 0 4px}h3{font-size:15px;margin:22px 0 6px}p{margin:0 0 10px}.mute{color:var(--mute);font-size:14px}
+#q{width:100%;height:44px;border:1px solid var(--line);border-radius:6px;background:var(--soft);padding:0 12px;margin-bottom:10px}
+.sys{border-top:1px solid var(--line)}.sys>div:first-child{display:flex;align-items:center;gap:8px}.sys>div:first-child>button{border:0;background:none;min-height:46px}
+.sys .nm{flex:1;text-align:left;padding:0;font-weight:500}.sys .nm i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:9px}.sys .nm{display:flex;align-items:center}.sys .nm>i{flex:none}.sys .nm small{color:var(--mute);font-weight:400;font-size:14px;margin-left:6px}
+.sys .only{font-size:14px;color:var(--red);padding:0 6px}.sys .eye{width:44px;padding:0;font-size:14px;color:var(--ink)}.sys .eye[aria-pressed=false]{color:var(--mute);text-decoration:line-through}.sys .eye[aria-pressed=true]{background:none;color:var(--ink)}
+.list{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 14px}.list button{min-height:36px;padding:2px 10px;font-size:14px;background:var(--soft);border-color:transparent}.list button[aria-pressed=true]{background:var(--red);color:var(--on)}
+#card{flex:none;max-height:52%;overflow-y:auto;border-top:3px solid var(--red);padding:14px 18px 18px;background:var(--pane)}#card[hidden]{display:none}
+#card header{display:flex;gap:8px;align-items:start}#card header div{flex:1}#card .en{font:600 17px/1.2 "Barlow Condensed",sans-serif;color:var(--mute)}
+#card b{display:block;margin-top:10px;font-size:14px;color:var(--red)}#card p{margin:2px 0 0;font-size:15px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tour{display:grid;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:11px 0;gap:0}.tour b{font-size:17px}.tour span{color:var(--mute);font-size:14px}.tour:hover b{color:var(--red)}
+.step{border-left:3px solid var(--line);padding:2px 0 16px 14px;cursor:pointer;display:block;width:100%;text-align:left;border-width:0 0 0 3px;border-radius:0;background:none}.step b{display:block}.step p{display:none;margin:4px 0 0;font-size:15px}.step.on{border-left-color:var(--red)}.step.on p{display:block}.step:not(.on) b{color:var(--mute);font-weight:500}
+.key{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:13px;text-align:center;margin:12px 0}.key>span{padding:5px 0;border-radius:4px;color:#fff}
+.dash{display:grid;grid-template-columns:1fr 1fr 1fr;background:#16191a;color:#eef0ee;border-radius:8px;padding:14px 6px;text-align:center;margin-bottom:12px}.dash b{display:block;font:700 40px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}.dash span{font-size:13px;color:#aab2b2}
+.ped{display:grid;grid-template-columns:76px 1fr 46px;align-items:center;gap:8px;font-size:15px}.ped input{width:100%;height:44px}.ped output{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;color:var(--mute)}
+.gate{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:10px 0}.gate button{font:700 22px/1 "Barlow Condensed",sans-serif;min-height:48px}#msg{min-height:3.2em;font-size:15px;border-left:3px solid var(--red);padding-left:12px;margin:12px 0}
+label.ck{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}label.ck input{width:20px;height:20px;accent-color:var(--red)}
+.st{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:10px 0;line-height:1.55}.st b{display:block}.st span{font-size:14.5px;color:var(--mute)}.st[aria-pressed=true]{background:none;color:var(--ink)}.st[aria-pressed=true] b{color:var(--red)}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}#labels div{position:absolute;left:0;top:0;white-space:nowrap;font-size:13.5px;font-weight:500;line-height:1;background:var(--ink);color:var(--pane);padding:6px 9px;border-radius:4px}#labels svg{position:absolute;inset:0;width:100%;height:100%}#labels line{stroke:var(--ink);stroke-width:1.3}#labels circle{fill:var(--red)}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:var(--bg);z-index:3;padding:20px}#load progress{width:240px;accent-color:var(--red)}
+details{margin-top:18px;font-size:14.5px}summary{cursor:pointer;min-height:40px;font-weight:500}details a{color:var(--red)}details li{margin-bottom:6px}
+@media(max-width:860px){#app{grid-template-columns:minmax(0,1fr);grid-template-rows:54% 46%}#side{border-left:0;border-top:1px solid var(--line)}h1{font-size:25px;left:16px;top:10px}h1 small{font-size:13px}#tools{gap:6px;bottom:8px;left:8px;right:8px}#tools>*{padding:2px 5px}input[type=range]{width:86px}#card{max-height:62%}#tabs button{min-height:46px}.xl{display:none!important}#app h1{font-size:22px;top:17px}#app h1 small{max-width:calc(100vw - 32px);margin-top:12px}#app:has([data-tab=tours][aria-selected=true]) h1 small{display:none}#app #lang{right:8px;top:8px;padding:3px}#app #lang button{min-height:38px;padding:2px 8px;font-size:13px}#app #lang i{display:none}#app #lang u{display:inline}#tools button{padding:2px 8px}#tools #ex{width:74px}#app .ped input{width:100%}html[data-lang=both] #tools button{padding:3px 7px}}
+/* 語言：.e 是雙語模式下的英文行 */
+#lang{position:absolute;right:16px;top:14px;z-index:4;display:flex;gap:2px;background:var(--pane);border-radius:8px;padding:4px}#lang i{font-style:normal}#lang u{display:none;text-decoration:none}#lang button{border-color:transparent;background:none;min-height:34px;padding:2px 11px;font-size:14px}#lang button[aria-pressed=true]{background:var(--ink)}
+html[data-lang=en] body,html[data-lang=en] h1 small{font-family:"Barlow","Noto Sans TC",system-ui,sans-serif}
+span.e.e.e{display:block;font:500 max(12px,.84em)/1.35 "Barlow",system-ui,sans-serif;color:var(--mute);margin:1px 0 0;padding:0;text-align:inherit}
+p>span.e.e.e,li>span.e.e.e,.st>span>span.e.e.e{font-size:.96em;font-weight:400;line-height:1.5;margin-top:4px}.step p,.st>span{line-height:1.6}html[data-lang=both] :is(.step p,.st>span){display:none;margin-top:6px}html[data-lang=both] :is(.step.on p,.st>span){display:block}h1 small span.e.e.e{font-size:13px}h2>span.e.e.e,h3>span.e.e.e{font-weight:600}
+button>span.e.e.e{line-height:1.15}[aria-pressed=true]>span.e.e.e,.key span.e.e.e,.dash span.e.e.e{color:inherit;opacity:.82}#card b>span.e.e.e{display:inline;margin-left:7px;color:inherit;font-size:1em}
+html[data-lang=both] button{line-height:1.25}html[data-lang=both] .list button{padding:5px 10px}html[data-lang=both] #tabs button{line-height:1.2;min-height:56px}#labels span.e.e.e{color:inherit;opacity:.8;font-size:12px;line-height:1;margin-top:4px}
+</style></head><body>
+<div id="app">
+<main id="view"><h1>1965 Mustang Fastback<small data-en="289 HI-PO, four-speed manual. Drag to rotate, click a part to read about it">289 HI-PO、四速手排。拖曳旋轉，點零件看說明</small></h1><div id="lang" role="group" aria-label="語言 Language"><button data-lang="zh" lang="zh-Hant">中文</button><button data-lang="en" lang="en" aria-label="English"><i>English</i><u>EN</u></button><button data-lang="both" aria-label="雙語 Bilingual">中 + EN</button></div><div id="labels"></div>
+<div id="tools"><div role="group" aria-label="車身外殼 Body shell"><button data-shell="solid" data-en="Body">外殼</button><button data-shell="ghost" data-en="X-ray">透視</button><button data-shell="hide" data-en="Stripped">拆殼</button></div>
+<div><label for="ex" data-en="Explode">爆炸圖</label><input id="ex" type="range" min="0" max="1" step=".01" value="0"></div>
+<div><button id="run" aria-pressed="true" data-en="Running">運轉</button><select id="slow" aria-label="播放速度 Playback speed"><option value="1" data-en="Real speed">實際速度</option><option value=".2" data-en="1/5 speed">慢 5 倍</option><option value=".05" selected data-en="1/20 speed">慢 20 倍</option><option value=".015" data-en="1/67 speed">慢 67 倍</option></select></div>
+<div class="xl"><button id="open" aria-pressed="false" data-en="Open doors and lids">打開車門與蓋板</button></div><div><button id="home" data-en="Reset view">重置視角</button></div></div>
+<div id="load"><p><b data-en="Assembling the 1965 Mustang">正在組裝 1965 Mustang</b></p><progress id="pg" max="7" value="0"></progress><p class="mute" id="lt">載入 3D 引擎</p></div></main>
+<aside id="side"><div id="tabs" role="tablist"><button role="tab" data-tab="parts" data-en="Parts">零件</button><button role="tab" data-tab="tours" data-en="How it works">運作</button><button role="tab" data-tab="drive" data-en="Drive">駕駛</button><button role="tab" data-tab="status" data-en="Condition">車況</button></div><div id="body"></div><section id="card" hidden></section></aside></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i);
+// tx：可含標記的顯示文字；tp：純文字（option、aria、placeholder）
+let saved;try{saved=localStorage.getItem('mustang-lang')}catch{}
+window.LANG=['zh','en','both'].includes(saved)?saved:/^zh/i.test(navigator.language)?'zh':'en';
+window.tx=(z,e)=>LANG==='zh'?z:LANG==='en'?e:`${z}<span class="e" lang="en">${e}</span>`;
+window.tp=(z,e)=>LANG==='zh'?z:LANG==='en'?e:`${z} ${e}`;
+window.applyLang=l=>{LANG=l;const h=document.documentElement;h.dataset.lang=l;h.lang=l==='en'?'en':'zh-Hant';document.title=l==='en'?'1965 Mustang 3D anatomy':'1965 Mustang 3D 解剖';
+  document.querySelectorAll('[data-en]').forEach(n=>{n.dataset.zh??=n.textContent;n.innerHTML=(n.tagName==='OPTION'?tp:tx)(n.dataset.zh,n.dataset.en)});
+  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l))};
+applyLang(LANG);$('lt').innerHTML=tx('載入 3D 引擎','Loading the 3D engine');
+try{
+  const [t,o,r]=await Promise.all([import('three'),import('three/addons/controls/OrbitControls.js'),import('three/addons/environments/RoomEnvironment.js')]);
+  window.THREE={...t,...o,...r};$('pg').value=1;
+  let n=1;for(const f of ['kit.js','body.js','engine.js','chassis.js','data.js','en.js','app.js']){$('lt').innerHTML=f==='app.js'?tx('裝上零件','Fitting the parts'):tx('讀取模型','Reading the model');await new Promise(r=>setTimeout(r));await new Promise((ok,no)=>{const s=document.createElement('script');s.src=f;s.onload=ok;s.onerror=()=>no(new Error(f));document.body.append(s)});n++;if($('pg'))$('pg').value=Math.min(7,n)}
+}catch(e){if($('lt'))$('lt').textContent=tp('載入失敗，這頁需要網路與 WebGL。','Could not load. This page needs a network connection and WebGL.')+' ('+e.message+')'}
+</script></body></html>
